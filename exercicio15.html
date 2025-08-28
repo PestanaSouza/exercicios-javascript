@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .classe{
+       background-color: rgb(245, 245, 238);
+       height: 20px;
+       border-radius: 5px;
+     }
+     .classe1{
+        background-color: yellow;
+        height: 20px;
+        border-radius: 5px;
+     }
+     .classe2{
+        background-color: red;
+        height: 20px;
+        border-radius: 5px;
+     }
+     .classe3{
+        background-color: green;
+        height: 20px;
+        border-radius: 5px;
+     }
+     </style>
+
+   <script>
+        function acionaCampo(){
+            var valorCampo =document.getElementById('campo').value
+            if(valorCampo.length<3){
+                document.getElementById('campo').className="classe2"
+            }else{
+                document.getElementById('campo').className="classe3"
+            }
+        }
+    </script>7
+
+</head>
+<body>
+    <input class="classe" id="campo" type="text" pnfocus="acionaCampo()"
+    onblur ="validaCampos()" placeholder="Dogite aqui"/>
+</body>
+</html>
